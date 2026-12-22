@@ -1,4 +1,4 @@
 discord.py==1.7.3
 legacy-cgi
 requests==2.34.2
-aiohttp==3.14.5
+aiohttp==3.7.4.post0
