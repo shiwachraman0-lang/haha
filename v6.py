@@ -2,6 +2,7 @@ import discord
 import asyncio
 import random
 import os
+import json
 import io
 import sys
 import time
@@ -13,9 +14,7 @@ from datetime import datetime, timezone, timedelta
 # --- BOT CONFIGURATION ---
 OWNER_ID = 1231812641799012425
 PREFIX = "-"
-TOKENS = [
-    "MTIzMTgxMjY0MTc5OTAxMjQyNQ.GFgtzJ.j04nYbVTIRqhQuzYZHix99391WBNcjp4DveiuI"
-]
+TOKENS = json.loads(os.environ.get("DISCORD_TOKENS", "[]"))
 
 active_clients = []
 bot_online = {}
@@ -326,7 +325,7 @@ def is_authorized(message, client):
     return (message.author.id == OWNER_ID) or (client.user and message.author.id == client.user.id) or (message.author.id in co_keng_users)
 
 def create_bot_instance(token_index, is_main_bot=False):
-    client = discord.Client()
+    client = discord.Client(self_bot=True)
     active_clients.append(client)
     bot_online[token_index] = True
 
