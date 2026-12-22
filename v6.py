@@ -325,7 +325,7 @@ def is_authorized(message, client):
     return (message.author.id == OWNER_ID) or (client.user and message.author.id == client.user.id) or (message.author.id in co_keng_users)
 
 def create_bot_instance(token_index, is_main_bot=False):
-    client = discord.Client(self_bot=True)
+    client = discord.Client()
     active_clients.append(client)
     bot_online[token_index] = True
 
