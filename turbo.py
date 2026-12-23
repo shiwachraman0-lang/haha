@@ -9,17 +9,9 @@ from datetime import datetime, timedelta
 import pytz
 
 
-OWNER_ID = "1234567890" 
+OWNER_ID = "1231812641799012425" 
 
-BOT_TOKENS = [
-    "bot1",
-   "bot2",
-   "bot3",
-   "",
-   "",
-
-   
-]
+BOT_TOKENS = [os.getenv("TOKEN1")]
 
 BOT_SETTINGS = {}
 
