@@ -1,1 +1,1 @@
-worker: python3 v6.py
+worker: python3 rndi.py
