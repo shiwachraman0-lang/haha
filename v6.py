@@ -2,7 +2,6 @@ import discord
 import asyncio
 import random
 import os
-import json
 import io
 import sys
 import time
@@ -14,7 +13,7 @@ from datetime import datetime, timezone, timedelta
 # --- BOT CONFIGURATION ---
 OWNER_ID = 1231812641799012425
 PREFIX = "-"
-TOKENS = json.loads(os.environ.get("DISCORD_TOKENS", "[]"))
+TOKENS = token = os.getenv("DISCORD_TOKEN").strip()
 
 active_clients = []
 bot_online = {}
