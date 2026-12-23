@@ -1682,4 +1682,4 @@ if __name__ == "__main__":
         for thread in threads:
             thread.join()
     except KeyboardInterrupt:
-        print("\n\033[91m[!] Shutting down all bots...\033[0m")\033[0m")
+        print("\n\033[91m[!] Shutting down all bots...\033[0m")
